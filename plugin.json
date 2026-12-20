@@ -1,0 +1,18 @@
+{
+  "name": "patchboard",
+  "displayName": "Patchboard",
+  "version": "1.0.0",
+  "description": "Local PR-style Git diff and hunk review workbench in the Auxiliary Pane: inspect unified or split diffs, pin inline file:line comments with drift detection, stage or revert individual hunks, and send structured review notes back to the agent.",
+  "author": {
+    "name": "OM CHAUHAN",
+    "url": "https://github.com/omm-prog"
+  },
+  "homepage": "https://github.com/omm-prog/Patchboard",
+  "repository": "https://github.com/omm-prog/Patchboard",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Patchboard and summarize risk hotspots in my uncommitted changes",
+    "Read my open Patchboard review comments and apply the requested fixes",
+    "Review the latest commit in Patchboard and check for leftover debug code"
+  ]
+}

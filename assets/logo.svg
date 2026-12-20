@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Background board with ~10% safe margin -->
+  <rect x="14" y="18" width="84" height="92" rx="14" fill="#181C20" stroke="#64748B" stroke-width="4"/>
+  <!-- Top diff header strip -->
+  <rect x="26" y="32" width="38" height="8" rx="4" fill="#94A3B8"/>
+  <!-- Added hunk bar -->
+  <rect x="26" y="48" width="58" height="11" rx="5.5" fill="#10B981"/>
+  <path d="M33.5 53.5h6M36.5 50.5v6" stroke="#052E16" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Removed hunk bar -->
+  <rect x="26" y="65" width="44" height="11" rx="5.5" fill="#F43F5E"/>
+  <path d="M33.5 70.5h6" stroke="#4C0519" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Context hunk bars -->
+  <rect x="26" y="83" width="50" height="7" rx="3.5" fill="#475569"/>
+  <rect x="26" y="95" width="34" height="7" rx="3.5" fill="#334155"/>
+  <!-- Pinned inline comment bubble -->
+  <path d="M74 28h32a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H91l-11 9v-9h-6a8 8 0 0 1-8-8V36a8 8 0 0 1 8-8Z" fill="#F59E0B" stroke="#181C20" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="80" cy="46" r="3.4" fill="#181C20"/>
+  <circle cx="90" cy="46" r="3.4" fill="#181C20"/>
+  <circle cx="100" cy="46" r="3.4" fill="#181C20"/>
+</svg>

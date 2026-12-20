@@ -1,0 +1,14 @@
+{
+  "name": "patchboard-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Build-only workspace for compiling Patchboard's single-file MCP App HTML (zero runtime dependencies).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.2.0",
+    "esbuild": "^0.25.0"
+  }
+}
